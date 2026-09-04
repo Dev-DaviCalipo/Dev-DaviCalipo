@@ -82,16 +82,6 @@ Principais frentes de atuação:
 - **DevOps e ferramentas:** Docker, Git, PM2, Linux, Windows Server, logs, monitoramento e testes
 - **Domínios de negócio:** automação logística, intralogística, CRM, atendimento, automação comercial e integração entre sistemas
 
-## O que estou buscando profissionalmente
-
-Busco oportunidades como **Desenvolvedor Full Stack Pleno** ou **Backend Node.js / TypeScript**, especialmente em times que trabalham com:
-
-- Integrações entre sistemas e APIs
-- Produtos B2B, SaaS, CRM, automação e operações
-- Sistemas críticos com eventos, logs, rastreabilidade e alta responsabilidade operacional
-- Aplicações com Node.js, TypeScript, React, PostgreSQL, MongoDB e Docker
-- IA aplicada a atendimento, produtividade, automação comercial ou processos internos
-
 ## Contato
 
 - GitHub: [@Dev-DaviCalipo](https://github.com/Dev-DaviCalipo)
