@@ -96,5 +96,3 @@ Busco oportunidades como **Desenvolvedor Full Stack Pleno** ou **Backend Node.js
 
 - GitHub: [@Dev-DaviCalipo](https://github.com/Dev-DaviCalipo)
 - LinkedIn: disponível na bio do perfil
-
-Estou aberto a conversas sobre vagas, projetos e oportunidades relacionadas a backend Node.js, Full Stack, integrações, automação logística, CRM e IA aplicada.
